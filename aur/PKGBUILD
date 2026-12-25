@@ -1,0 +1,22 @@
+# Maintainer: Fractal Manifold S.L. <https://detailed.art/legal>
+# The application as we publish it, already built, with Java inside. It is not open source: see LICENSE.
+pkgname=detailedart-bin
+pkgver=0.1.0
+pkgrel=1
+pkgdesc='Photo editing with AI (alpha version)'
+arch=(x86_64)
+url='https://detailed.art'
+license=('LicenseRef-proprietary')
+depends=(alsa-lib fontconfig gcc-libs glibc libglvnd libx11 libxext libxi libxrender libxtst xdg-utils)
+optdepends=('libsecret: keep the session in the keyring')
+provides=(detailedart)
+conflicts=(detailedart)
+# Java's own libraries stay as they were built, and there is nothing to debug.
+options=(!strip !debug)
+source=("https://github.com/fractal-manifold/detailedart-releases/releases/download/v$pkgver/detailedart-$pkgver-linux-x64.pkg.tar.zst")
+sha256sums=('ebe2ba1ddd11f4f7845154b955c00e637b8013d42d9553bb07cdb3ba859a28f7')
+
+package() {
+  cp -a opt usr "$pkgdir/"
+  mv "$pkgdir/usr/share/licenses/detailedart" "$pkgdir/usr/share/licenses/$pkgname"
+}
