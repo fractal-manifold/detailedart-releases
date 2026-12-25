@@ -1399,7 +1399,10 @@ SOFTWARE.
 ==============================================================================
 
 The face mesh and face blendshapes models of MediaPipe, by Google, are under the
-Apache License 2.0 (part 9). The detector YuNet is under the MIT License:
+Apache License 2.0 (part 9). They have been changed: Fractal Manifold S.L. converted
+both from the TensorFlow Lite files of Google's face_landmarker.task (float16,
+version 1) to ONNX with tf2onnx, as face-mesh.onnx and face-blendshapes.onnx. The
+detector YuNet is under the MIT License:
 
 MIT License
 
