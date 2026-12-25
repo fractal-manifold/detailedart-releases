@@ -1,6 +1,6 @@
 pkgbase = detailedart-bin
 	pkgdesc = Photo editing with AI (alpha version)
-	pkgver = 0.1.0
+	pkgver = 0.1.1
 	pkgrel = 1
 	url = https://detailed.art
 	arch = x86_64
@@ -21,7 +21,7 @@ pkgbase = detailedart-bin
 	conflicts = detailedart
 	options = !strip
 	options = !debug
-	source = https://github.com/fractal-manifold/detailedart-releases/releases/download/v0.1.0/detailedart-0.1.0-linux-x64.pkg.tar.zst
-	sha256sums = ebe2ba1ddd11f4f7845154b955c00e637b8013d42d9553bb07cdb3ba859a28f7
+	source = https://github.com/fractal-manifold/detailedart-releases/releases/download/v0.1.1/detailedart-0.1.1-linux-x64.pkg.tar.zst
+	sha256sums = 750b63c631c057700cda044ebecb5887aea38d3b30586604b5f9d5f58abcbc3e
 
 pkgname = detailedart-bin
