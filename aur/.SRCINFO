@@ -1,0 +1,27 @@
+pkgbase = detailedart-bin
+	pkgdesc = Photo editing with AI (alpha version)
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://detailed.art
+	arch = x86_64
+	license = LicenseRef-proprietary
+	depends = alsa-lib
+	depends = fontconfig
+	depends = gcc-libs
+	depends = glibc
+	depends = libglvnd
+	depends = libx11
+	depends = libxext
+	depends = libxi
+	depends = libxrender
+	depends = libxtst
+	depends = xdg-utils
+	optdepends = libsecret: keep the session in the keyring
+	provides = detailedart
+	conflicts = detailedart
+	options = !strip
+	options = !debug
+	source = https://github.com/fractal-manifold/detailedart-releases/releases/download/v0.1.0/detailedart-0.1.0-linux-x64.pkg.tar.zst
+	sha256sums = ebe2ba1ddd11f4f7845154b955c00e637b8013d42d9553bb07cdb3ba859a28f7
+
+pkgname = detailedart-bin
