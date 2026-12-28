@@ -1,7 +1,7 @@
 # Maintainer: Fractal Manifold S.L. <https://detailed.art/legal>
 # The application as we publish it, already built, with Java inside. It is not open source: see LICENSE.
 pkgname=detailedart-bin
-pkgver=0.1.3
+pkgver=0.1.4
 pkgrel=1
 pkgdesc='Photo editing with AI (alpha version)'
 arch=(x86_64)
@@ -16,7 +16,7 @@ options=(!strip !debug)
 # As in the package that this one takes apart: makepkg gives this date to every file, and Java knows its kept start by it.
 SOURCE_DATE_EPOCH=0
 source=("https://github.com/fractal-manifold/detailedart-releases/releases/download/v$pkgver/detailedart-$pkgver-linux-x64.pkg.tar.zst")
-sha256sums=('0d974df7915311001081dcc73ef3842641fe041392e822a64c569a953034fcdd')
+sha256sums=('14b486dff140cf95cd2e46371d64871e46bbe13e881cf91ef1d5e9bbf441a5ce')
 
 package() {
   cp -a opt usr "$pkgdir/"
