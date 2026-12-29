@@ -1,0 +1,10 @@
+[Flatpak Ref]
+Title=Detailed.art
+Name=art.detailed.DetailedArt
+Branch=stable
+Url=https://fractal-manifold.github.io/detailedart-releases/repo/
+SuggestRemoteName=detailedart
+Homepage=https://detailed.art
+IsRuntime=false
+GPGKey=mDMEazKJ1RYJKwYBBAHaRw8BAQdAGSVJ5huOj5oOmi8VqvksNgQIyYsr5Vc2IBQkhsr+Vce0MERldGFpbGVkLmFydCByZXBvc2l0b3JpZXMgPGNvbnRhY3RAZGV0YWlsZWQuYXJ0PoiQBBMWCgA4FiEE0XG/m5TKL5CSdyBkDx34Jl3hlikFAmsyidUCGwMFCwkIBwIGFQoJCAsCBBYCAwECHgECF4AACgkQDx34Jl3hlinafQD/crOy8rdfVvNRwnLO0MsvOrca7ZyijJgScV0rIScEjWIA/1FeMZa5n9GxTTbxY/6waWF6nWixRttucvBrrtHN5j0I
+RuntimeRepo=https://dl.flathub.org/repo/flathub.flatpakrepo
